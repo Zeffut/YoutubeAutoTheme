@@ -1,0 +1,12 @@
+{
+  "name": "youtube-auto-theme",
+  "version": "1.1.0",
+  "description": "Extension Chrome qui synchronise le thème de YouTube avec celui du système.",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check content.js && node --check generate-icons.js && node --check test.js",
+    "build:icons": "node generate-icons.js"
+  }
+}
